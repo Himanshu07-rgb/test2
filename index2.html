@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- intial scale: is for zoom out and zoom in purpose -->
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- heading -->
+    <h1>Welcome to HTML<h1>
+    <h2>Welcome to HTML<h2>
+    <h3>Welcome to HTML<h3>
+    <h4>Welcome to HTML<h4>
+    <h5>Welcome to HTML<h5>
+    <h6>Welcome to HTML<h6>
+
+    <!-- paragarph -->
+    <p>This is my first paragraph in HTML.</p>
+
+    <strong>This text is important.</strong>
+    and <em>This text is emphasized.</em>
+    and <i>This text is italic.</i>
+
+    <!-- create a links and images -->
+    <h2>
+        <a href="www.youtube.com">Go to youtube</a>
+    </h2>
+
+    <a href="j.html">Go to sample page</a>
+
+    <!-- image -->
+    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+         alt="sample image"
+         height="300px"
+         width="600px">
+
+    <!-- types of list -->
+    <!-- Unordered list it start from ul as head and li to create list -->
+    <h2>Unordered List</h2>
+    <ul type="circle">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <!-- ol for ordered list -->
+    <h2>Ordered List</h2>
+
+    <!-- ol type me jis typeme likhna hai like jo bhi likhenge wo serially likhe ga -->
+    <ol type="A">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+
+    <!-- ol start -->
+    <ol start="100">
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+    </ol>
+
+    <!-- description list -->
+    <dl>
+        <dt>Dt for descriptionn title</dt>
+        <dd>dd for description details</dd>
+    </dl>
+
+    <!-- table in html -->
+    <table border="1">
+        <caption align="top">
+            <b><i>Student Data</b>
+        </caption></i></caption>
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll no</th>
+                <th>Class</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Alice</td>
+                <td>101</td>
+                <td>10th</td>
+            </tr>
+
+            <tr>
+                <td>Bob</td>
+                <td>102</td>
+                <td>10th</td>
+            </tr>
+
+            <tr>
+                <td>Charlie</td>
+                <td>103</td>
+                <td>10th</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Nav tab is used to create a navigation bar -->
+    <nav>
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Services</a>
+        <a href="">Contact</a>
+    </nav>
+
+    <!-- footer -->
+    <footer>
+        <p>Copyright © 2024 MyWebsite</p>
+    </footer>
+
+    <hr>form
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <h1><b>Form</b></h1>
+
+        <form action="" method="">
+
+            <label for="UserName">UserName:</label>
+            <input type="text" name="" id="" placeholder="Enter your username" required>
+
+            <label for="Email">Email:</label>
+            <input type="Email" Email="" id="" placeholder="Enter your email" required>
+
+            <label for="Password">Password:</label>
+            <input type="Password" Password="" id="" placeholder="Enter your password" required>
+
+            <label type="">Date of Birth:</label>
+            <input type="date" date="" id="" required>
+
+            <label type="">Phone Number:</label>
+            <input type="Phone number" Phone number="" id="" placeholder="Enter your phone number">
+
+            <label for="">Gender</label>
+            <input type="radio" value="Male" checked>male
+            <input type="radio" vlaue="Female">female
+
+            <label for="">Skill</label>
+            <input type="checkbox" name="skill" id=""> HTML
+            <input type="checkbox" name="skill" id="">CSS
+
+            <label for="courses">Courses</label>
+            <select name="" id="">
+                <option value="">--select--</option>
+                <option value="">HTML</option>
+                <option value="">CSS</option>
+                <option value="">React</option>
+                <option value="">Angular</option>
+            </select>
+            <br>
+
+            <label for="file">Upload File:</label>
+            <input type="file" accept=" .pdf,.docx" name="" id="">
+            <br>
+
+            <label for="color">color:</label>
+            <input type="color" name="" id="">
+            <br>
+
+            <lebel for="comments">Comments:</label>
+            <textarea name="comments" id="" cols="30" rows="5" maxlength="200"
+                placeholder="Enter your comments here..."></textarea>
+
+            <button>submit</button>
+            <input type="submit" name="" id="" value="submit">
+            <br>
+
+            <input type="reset" name="" id="" value="reset">
+
+        </form>
+    </fieldset>
+
+</body>
+</html>

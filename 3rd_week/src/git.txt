@@ -1,0 +1,3 @@
+check for git version :  git --version
+1. intialize the git repo: git int
+2. add the files: git add  .
